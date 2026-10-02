@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary: #00f0ff;
+    --secondary: #ff0077;
+    --accent: #7928ca;
+    --bg-dark: #05060f;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-dark);
+    color: #e2e8f0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    user-select: none;
+  }
+}
+
+/* Custom Cyber Glow Effects */
+.glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.7), 0 0 20px rgba(0, 240, 255, 0.4);
+}
+
+.glow-pink {
+  text-shadow: 0 0 10px rgba(255, 0, 119, 0.7), 0 0 20px rgba(255, 0, 119, 0.4);
+}
+
+.box-glow-cyan {
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.25), inset 0 0 15px rgba(0, 240, 255, 0.1);
+}
+
+.box-glow-pink {
+  box-shadow: 0 0 25px rgba(255, 0, 119, 0.25), inset 0 0 15px rgba(255, 0, 119, 0.1);
+}
+
+/* Glassmorphism Cyber Card */
+.cyber-card {
+  background: rgba(10, 15, 30, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #05060f;
+}
+::-webkit-scrollbar-thumb {
+  background: #00f0ff;
+  border-radius: 3px;
+}
